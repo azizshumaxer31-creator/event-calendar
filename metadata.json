@@ -1,0 +1,5 @@
+{
+  "name": "Event Calendar",
+  "description": "A minimalist and responsive event calendar application built with React, TypeScript, and Tailwind CSS. It allows users to manage their events with different categories and supports light/dark themes, storing all data locally.",
+  "requestFramePermissions": []
+}
